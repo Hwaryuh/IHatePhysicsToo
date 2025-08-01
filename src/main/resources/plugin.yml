@@ -1,0 +1,11 @@
+name: IHatePhysicsToo
+version: ${version}
+main: semicolon.murinn.ihatephysics.Main
+api-version: '1.21'
+authors: [ Miinne ]
+contributors: [ murinn ]
+commands:
+  hatephysics:
+    aliases: [hp, haph]
+    description: Simply kick PHYSICS from server.
+    usage: "/hatephysics(also 'hp', 'haph') [true/false]"
